@@ -1,0 +1,21 @@
+# HashEye - Requirements
+# This tool uses only Python standard library
+# No external dependencies required
+
+# Python 3.6+ is required
+# The following modules are used (all part of standard library):
+# - argparse (command-line argument parsing)
+# - base64 (Base64 encoding/decoding)
+# - json (JSON output)
+# - math (entropy calculations)
+# - re (regular expressions)
+# - sys (system-specific parameters)
+
+# If you want to ensure Python version compatibility, you can use:
+# python_requires>=3.6
+
+# For development/testing (optional):
+# pytest>=7.0.0  # For running tests
+# black>=22.0.0  # For code formatting
+# flake8>=4.0.0  # For linting
+
